@@ -1,16 +1,19 @@
-## Hi there 👋
+# SubSyntax Studio
 
-<!--
-**djandrew86-png/djandrew86-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Subtitle tools for editors.
 
-Here are some ideas to get you started:
+## Products
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **SubSyntax AE** - CEP panel for Adobe After Effects: 12-language grammar-aware text splitting, cloud Whisper transcription, SRT/WebVTT import, cue editing, styled subtitle layers with appearance effects (Fade, Pop, Slide, Bounce, Zoom) and Word FX. Includes a built-in local JS/WASM audio engine - no FFmpeg and no helper binaries.
+- **SubSyntax QA** - plugin for Subtitle Edit: subtitle QA, automatic repairs, diff highlighting and CSV reports.
+
+Website: https://sub-syntax.com
+
+## Links
+
+- Products and downloads: https://sub-syntax.com/plugins/
+- After Effects feature guide: https://sub-syntax.com/downloads/download.php?id=subsyntax-ae-guide
+
+## Contact
+
+For support, feature requests and licensing questions, use the contact form on https://sub-syntax.com.
